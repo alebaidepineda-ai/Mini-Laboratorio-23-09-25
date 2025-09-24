@@ -1,0 +1,51 @@
+body{
+    background-color: beige;
+}
+
+.coming-soon-regular {
+  font-family: "Coming Soon", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.boton{
+    background-color: red;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 100px;
+    border: none;
+}
+.rojo{
+    color: red;
+ }
+
+#menu a{
+    color: darkgray;
+    text-decoration: none;
+}
+
+.fondo{
+    background-color: lightgrey;
+}
+
+.icono{
+    font-size: 20px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
